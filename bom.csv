@@ -1,0 +1,4 @@
+﻿item,qty,notes,approx_cost_inr
+ESP32-C3 SuperMini,1,Built-in BLE and onboard BOOT button on GPIO 9,250
+OLED Display 128x64 U8g2,1,I2C panel wired to GPIO 5 SDA and GPIO 6 SCL,200
+Jumper wires / solder,1,Point-to-point prototype wiring without PCB,50

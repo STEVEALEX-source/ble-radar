@@ -1,0 +1,6 @@
+﻿ESP32-C3 SuperMini -> U8g2 OLED
+3V3    -> VCC
+GND    -> GND
+GPIO 5 -> SDA
+GPIO 6 -> SCL
+GPIO 9 -> onboard BOOT button (active LOW, INPUT_PULLUP)
