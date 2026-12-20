@@ -15,17 +15,6 @@ A small handheld Bluetooth finder made with an ESP32 C3 SuperMini and a 128x64 O
 * **KiCad Project:** [pcb/ble-radar.kicad_pro](pcb/ble-radar.kicad_pro)
 * **Gerbers (ZIP):** [pcb/ble-radar-gerbers.zip](pcb/ble-radar-gerbers.zip)
 
-## Full Model Preview
-
-![Full Assembly Preview](assets/full_model.png)
-
-## Schematic & PCB
-
-![Schematic Diagram](assets/schematic.png) ![PCB Layout](assets/pcb_layout.png)
-
-## Wiring Diagram
-
-![Wiring Diagram](assets/wiring_diagram.png)
 
 ## How It Works
 
