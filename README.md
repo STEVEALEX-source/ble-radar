@@ -4,9 +4,28 @@ A small handheld Bluetooth finder made with an ESP32 C3 SuperMini and a 128x64 O
 
 ## Build Photos
 
-![Build Photo 1](assets/17976838734756738482770325167236.jpg)
-![Build Photo 2](assets/17976838912697527294359299157464.jpg)
+![Build Photo 1](assets/17976838734756738482770325167236.jpg) ![Build Photo 2](assets/17976838912697527294359299157464.jpg)
 
+## CAD & PCB Layout
+
+* **3D Assembly (STEP):** [cad/ble_radar_assembly.step](cad/ble_radar_assembly.step)
+* **Source CAD (OpenSCAD):** [cad/ble_radar_assembly.scad](cad/ble_radar_assembly.scad)
+* **PCB Layout (KiCad):** [pcb/ble-radar.kicad_pcb](pcb/ble-radar.kicad_pcb)
+* **Schematic (KiCad):** [pcb/ble-radar.kicad_sch](pcb/ble-radar.kicad_sch)
+* **KiCad Project:** [pcb/ble-radar.kicad_pro](pcb/ble-radar.kicad_pro)
+* **Gerbers (ZIP):** [pcb/ble-radar-gerbers.zip](pcb/ble-radar-gerbers.zip)
+
+## Full Model Preview
+
+![Full Assembly Preview](assets/full_model.png)
+
+## Schematic & PCB
+
+![Schematic Diagram](assets/schematic.png) ![PCB Layout](assets/pcb_layout.png)
+
+## Wiring Diagram
+
+![Wiring Diagram](assets/wiring_diagram.png)
 
 ## How It Works
 
@@ -22,7 +41,7 @@ Use the onboard BOOT button or external SW1 navigation button on GPIO 9:
 
 * 1x tap: Switch to the next device.
 * 2x tap: Lock onto the current device and save it, or unlock back to scanning.
-* Hold (~1 second): Forget the saved device and go back to SCAN.
+* Hold (\~1 second): Forget the saved device and go back to SCAN.
 
 Use SW2 (power button/switch) between battery OUT+ and ESP32-C3 5V to turn the device on and off.
 
@@ -65,8 +84,8 @@ Do not hold BOOT while plugging in USB or flashing unless you need manual bootlo
 * `wiring.md`
 * `firmware/ble_radar_v3.ino`
 * `hardware/pinout.txt`
-* `cad/ble_radar_assembly.step`
-* `cad/ble_radar_assembly.scad`
-* `pcb/ble-radar-gerbers.zip`
-* `pcb/ble-radar.kicad_pro`, `pcb/ble-radar.kicad_sch`, `pcb/ble-radar.kicad_pcb`
-* `assets/full_model.png`, `assets/schematic.png`, `assets/pcb_layout.png`, `assets/wiring_diagram.png`
+* [`cad/ble_radar_assembly.step`](cad/ble_radar_assembly.step)
+* [`cad/ble_radar_assembly.scad`](cad/ble_radar_assembly.scad)
+* [`pcb/ble-radar-gerbers.zip`](pcb/ble-radar-gerbers.zip)
+* [`pcb/ble-radar.kicad_pro`](pcb/ble-radar.kicad_pro), [`pcb/ble-radar.kicad_sch`](pcb/ble-radar.kicad_sch), [`pcb/ble-radar.kicad_pcb`](pcb/ble-radar.kicad_pcb)
+* `assets/full_model.png`, `assets/schematic.png`, `assets/pcb_layout.png`, `assets/wiri
