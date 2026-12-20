@@ -1,4 +1,8 @@
-﻿item,qty,notes,approx_cost_inr
-ESP32-C3 SuperMini,1,Built-in BLE and onboard BOOT button on GPIO 9,250
-OLED Display 128x64 U8g2,1,I2C panel wired to GPIO 5 SDA and GPIO 6 SCL,200
-Jumper wires / solder,1,Point-to-point prototype wiring without PCB,50
+Part,Type,Quantity,Unit price (INR),Line total (INR),Link,Vendor,Funding,Notes
+ESP32-C3 SuperMini,Part,1,400.00,400.00,https://www.amazon.in/cart,amazon,Grant,Built-in BLE and onboard BOOT button on GPIO 9
+OLED Display 128x64 U8g2,Part,1,500.00,500.00,https://www.amazon.in/cart,amazon,Grant,I2C panel wired to GPIO 5 SDA and GPIO 6 SCL
+Jumper wires / solder,Part,1,450.00,450.00,https://www.amazon.in/cart,amazon,Grant,Point-to-point prototype wiring without PCB
+3d printed encloser,3D printed,1,500.00,500.00,https://www.amazon.in/cart,amazon,Grant,
+battery/buttons,Part,1,300.00,300.00,https://www.amazon.in/cart,amazon,Grant,
+proto board,Part,1,150.00,150.00,https://www.amazon.in/cart,amazon,Grant,
+Total,,,,2300.00,,,,
