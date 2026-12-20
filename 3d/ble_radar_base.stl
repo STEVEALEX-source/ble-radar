@@ -1,0 +1,422 @@
+solid ble_radar_base
+  facet normal 0 0 0
+    outer loop
+      vertex 0.000 0.000 0.000
+      vertex 65.200 65.200 0.000
+      vertex 65.200 0.000 0.000
+    endloop
+  endfacet
+  facet normal 0 0 0
+    outer loop
+      vertex 0.000 0.000 0.000
+      vertex 0.000 65.200 0.000
+      vertex 65.200 65.200 0.000
+    endloop
+  endfacet
+  facet normal 0 0 0
+    outer loop
+      vertex 0.000 0.000 2.000
+      vertex 65.200 0.000 2.000
+      vertex 65.200 65.200 2.000
+    endloop
+  endfacet
+  facet normal 0 0 0
+    outer loop
+      vertex 0.000 0.000 2.000
+      vertex 65.200 65.200 2.000
+      vertex 0.000 65.200 2.000
+    endloop
+  endfacet
+  facet normal 0 0 0
+    outer loop
+      vertex 0.000 0.000 0.000
+      vertex 65.200 0.000 0.000
+      vertex 65.200 0.000 2.000
+    endloop
+  endfacet
+  facet normal 0 0 0
+    outer loop
+      vertex 0.000 0.000 0.000
+      vertex 65.200 0.000 2.000
+      vertex 0.000 0.000 2.000
+    endloop
+  endfacet
+  facet normal 0 0 0
+    outer loop
+      vertex 65.200 65.200 0.000
+      vertex 0.000 65.200 0.000
+      vertex 0.000 65.200 2.000
+    endloop
+  endfacet
+  facet normal 0 0 0
+    outer loop
+      vertex 65.200 65.200 0.000
+      vertex 0.000 65.200 2.000
+      vertex 65.200 65.200 2.000
+    endloop
+  endfacet
+  facet normal 0 0 0
+    outer loop
+      vertex 0.000 0.000 0.000
+      vertex 0.000 0.000 2.000
+      vertex 0.000 65.200 2.000
+    endloop
+  endfacet
+  facet normal 0 0 0
+    outer loop
+      vertex 0.000 0.000 0.000
+      vertex 0.000 65.200 2.000
+      vertex 0.000 65.200 0.000
+    endloop
+  endfacet
+  facet normal 0 0 0
+    outer loop
+      vertex 65.200 0.000 0.000
+      vertex 65.200 65.200 0.000
+      vertex 65.200 65.200 2.000
+    endloop
+  endfacet
+  facet normal 0 0 0
+    outer loop
+      vertex 65.200 0.000 0.000
+      vertex 65.200 65.200 2.000
+      vertex 65.200 0.000 2.000
+    endloop
+  endfacet
+  facet normal 0 0 0
+    outer loop
+      vertex 0.000 0.000 2.000
+      vertex 65.200 2.000 2.000
+      vertex 65.200 0.000 2.000
+    endloop
+  endfacet
+  facet normal 0 0 0
+    outer loop
+      vertex 0.000 0.000 2.000
+      vertex 0.000 2.000 2.000
+      vertex 65.200 2.000 2.000
+    endloop
+  endfacet
+  facet normal 0 0 0
+    outer loop
+      vertex 0.000 0.000 12.000
+      vertex 65.200 0.000 12.000
+      vertex 65.200 2.000 12.000
+    endloop
+  endfacet
+  facet normal 0 0 0
+    outer loop
+      vertex 0.000 0.000 12.000
+      vertex 65.200 2.000 12.000
+      vertex 0.000 2.000 12.000
+    endloop
+  endfacet
+  facet normal 0 0 0
+    outer loop
+      vertex 0.000 0.000 2.000
+      vertex 65.200 0.000 2.000
+      vertex 65.200 0.000 12.000
+    endloop
+  endfacet
+  facet normal 0 0 0
+    outer loop
+      vertex 0.000 0.000 2.000
+      vertex 65.200 0.000 12.000
+      vertex 0.000 0.000 12.000
+    endloop
+  endfacet
+  facet normal 0 0 0
+    outer loop
+      vertex 65.200 2.000 2.000
+      vertex 0.000 2.000 2.000
+      vertex 0.000 2.000 12.000
+    endloop
+  endfacet
+  facet normal 0 0 0
+    outer loop
+      vertex 65.200 2.000 2.000
+      vertex 0.000 2.000 12.000
+      vertex 65.200 2.000 12.000
+    endloop
+  endfacet
+  facet normal 0 0 0
+    outer loop
+      vertex 0.000 0.000 2.000
+      vertex 0.000 0.000 12.000
+      vertex 0.000 2.000 12.000
+    endloop
+  endfacet
+  facet normal 0 0 0
+    outer loop
+      vertex 0.000 0.000 2.000
+      vertex 0.000 2.000 12.000
+      vertex 0.000 2.000 2.000
+    endloop
+  endfacet
+  facet normal 0 0 0
+    outer loop
+      vertex 65.200 0.000 2.000
+      vertex 65.200 2.000 2.000
+      vertex 65.200 2.000 12.000
+    endloop
+  endfacet
+  facet normal 0 0 0
+    outer loop
+      vertex 65.200 0.000 2.000
+      vertex 65.200 2.000 12.000
+      vertex 65.200 0.000 12.000
+    endloop
+  endfacet
+  facet normal 0 0 0
+    outer loop
+      vertex 0.000 63.200 2.000
+      vertex 65.200 65.200 2.000
+      vertex 65.200 63.200 2.000
+    endloop
+  endfacet
+  facet normal 0 0 0
+    outer loop
+      vertex 0.000 63.200 2.000
+      vertex 0.000 65.200 2.000
+      vertex 65.200 65.200 2.000
+    endloop
+  endfacet
+  facet normal 0 0 0
+    outer loop
+      vertex 0.000 63.200 12.000
+      vertex 65.200 63.200 12.000
+      vertex 65.200 65.200 12.000
+    endloop
+  endfacet
+  facet normal 0 0 0
+    outer loop
+      vertex 0.000 63.200 12.000
+      vertex 65.200 65.200 12.000
+      vertex 0.000 65.200 12.000
+    endloop
+  endfacet
+  facet normal 0 0 0
+    outer loop
+      vertex 0.000 63.200 2.000
+      vertex 65.200 63.200 2.000
+      vertex 65.200 63.200 12.000
+    endloop
+  endfacet
+  facet normal 0 0 0
+    outer loop
+      vertex 0.000 63.200 2.000
+      vertex 65.200 63.200 12.000
+      vertex 0.000 63.200 12.000
+    endloop
+  endfacet
+  facet normal 0 0 0
+    outer loop
+      vertex 65.200 65.200 2.000
+      vertex 0.000 65.200 2.000
+      vertex 0.000 65.200 12.000
+    endloop
+  endfacet
+  facet normal 0 0 0
+    outer loop
+      vertex 65.200 65.200 2.000
+      vertex 0.000 65.200 12.000
+      vertex 65.200 65.200 12.000
+    endloop
+  endfacet
+  facet normal 0 0 0
+    outer loop
+      vertex 0.000 63.200 2.000
+      vertex 0.000 63.200 12.000
+      vertex 0.000 65.200 12.000
+    endloop
+  endfacet
+  facet normal 0 0 0
+    outer loop
+      vertex 0.000 63.200 2.000
+      vertex 0.000 65.200 12.000
+      vertex 0.000 65.200 2.000
+    endloop
+  endfacet
+  facet normal 0 0 0
+    outer loop
+      vertex 65.200 63.200 2.000
+      vertex 65.200 65.200 2.000
+      vertex 65.200 65.200 12.000
+    endloop
+  endfacet
+  facet normal 0 0 0
+    outer loop
+      vertex 65.200 63.200 2.000
+      vertex 65.200 65.200 12.000
+      vertex 65.200 63.200 12.000
+    endloop
+  endfacet
+  facet normal 0 0 0
+    outer loop
+      vertex 0.000 2.000 2.000
+      vertex 2.000 63.200 2.000
+      vertex 2.000 2.000 2.000
+    endloop
+  endfacet
+  facet normal 0 0 0
+    outer loop
+      vertex 0.000 2.000 2.000
+      vertex 0.000 63.200 2.000
+      vertex 2.000 63.200 2.000
+    endloop
+  endfacet
+  facet normal 0 0 0
+    outer loop
+      vertex 0.000 2.000 12.000
+      vertex 2.000 2.000 12.000
+      vertex 2.000 63.200 12.000
+    endloop
+  endfacet
+  facet normal 0 0 0
+    outer loop
+      vertex 0.000 2.000 12.000
+      vertex 2.000 63.200 12.000
+      vertex 0.000 63.200 12.000
+    endloop
+  endfacet
+  facet normal 0 0 0
+    outer loop
+      vertex 0.000 2.000 2.000
+      vertex 2.000 2.000 2.000
+      vertex 2.000 2.000 12.000
+    endloop
+  endfacet
+  facet normal 0 0 0
+    outer loop
+      vertex 0.000 2.000 2.000
+      vertex 2.000 2.000 12.000
+      vertex 0.000 2.000 12.000
+    endloop
+  endfacet
+  facet normal 0 0 0
+    outer loop
+      vertex 2.000 63.200 2.000
+      vertex 0.000 63.200 2.000
+      vertex 0.000 63.200 12.000
+    endloop
+  endfacet
+  facet normal 0 0 0
+    outer loop
+      vertex 2.000 63.200 2.000
+      vertex 0.000 63.200 12.000
+      vertex 2.000 63.200 12.000
+    endloop
+  endfacet
+  facet normal 0 0 0
+    outer loop
+      vertex 0.000 2.000 2.000
+      vertex 0.000 2.000 12.000
+      vertex 0.000 63.200 12.000
+    endloop
+  endfacet
+  facet normal 0 0 0
+    outer loop
+      vertex 0.000 2.000 2.000
+      vertex 0.000 63.200 12.000
+      vertex 0.000 63.200 2.000
+    endloop
+  endfacet
+  facet normal 0 0 0
+    outer loop
+      vertex 2.000 2.000 2.000
+      vertex 2.000 63.200 2.000
+      vertex 2.000 63.200 12.000
+    endloop
+  endfacet
+  facet normal 0 0 0
+    outer loop
+      vertex 2.000 2.000 2.000
+      vertex 2.000 63.200 12.000
+      vertex 2.000 2.000 12.000
+    endloop
+  endfacet
+  facet normal 0 0 0
+    outer loop
+      vertex 63.200 2.000 2.000
+      vertex 65.200 63.200 2.000
+      vertex 65.200 2.000 2.000
+    endloop
+  endfacet
+  facet normal 0 0 0
+    outer loop
+      vertex 63.200 2.000 2.000
+      vertex 63.200 63.200 2.000
+      vertex 65.200 63.200 2.000
+    endloop
+  endfacet
+  facet normal 0 0 0
+    outer loop
+      vertex 63.200 2.000 12.000
+      vertex 65.200 2.000 12.000
+      vertex 65.200 63.200 12.000
+    endloop
+  endfacet
+  facet normal 0 0 0
+    outer loop
+      vertex 63.200 2.000 12.000
+      vertex 65.200 63.200 12.000
+      vertex 63.200 63.200 12.000
+    endloop
+  endfacet
+  facet normal 0 0 0
+    outer loop
+      vertex 63.200 2.000 2.000
+      vertex 65.200 2.000 2.000
+      vertex 65.200 2.000 12.000
+    endloop
+  endfacet
+  facet normal 0 0 0
+    outer loop
+      vertex 63.200 2.000 2.000
+      vertex 65.200 2.000 12.000
+      vertex 63.200 2.000 12.000
+    endloop
+  endfacet
+  facet normal 0 0 0
+    outer loop
+      vertex 65.200 63.200 2.000
+      vertex 63.200 63.200 2.000
+      vertex 63.200 63.200 12.000
+    endloop
+  endfacet
+  facet normal 0 0 0
+    outer loop
+      vertex 65.200 63.200 2.000
+      vertex 63.200 63.200 12.000
+      vertex 65.200 63.200 12.000
+    endloop
+  endfacet
+  facet normal 0 0 0
+    outer loop
+      vertex 63.200 2.000 2.000
+      vertex 63.200 2.000 12.000
+      vertex 63.200 63.200 12.000
+    endloop
+  endfacet
+  facet normal 0 0 0
+    outer loop
+      vertex 63.200 2.000 2.000
+      vertex 63.200 63.200 12.000
+      vertex 63.200 63.200 2.000
+    endloop
+  endfacet
+  facet normal 0 0 0
+    outer loop
+      vertex 65.200 2.000 2.000
+      vertex 65.200 63.200 2.000
+      vertex 65.200 63.200 12.000
+    endloop
+  endfacet
+  facet normal 0 0 0
+    outer loop
+      vertex 65.200 2.000 2.000
+      vertex 65.200 63.200 12.000
+      vertex 65.200 2.000 12.000
+    endloop
+  endfacet
+endsolid ble_radar_base
