@@ -4,8 +4,8 @@ A small handheld Bluetooth finder made with an ESP32 C3 SuperMini and a 128x64 O
 
 ## Build Photos
 
-![Build Photo 1](17976838734756738482770325167236.jpg)
-![Build Photo 2](17976838912697527294359299157464.jpg)
+![Build Photo 1](assets/17976838734756738482770325167236.jpg)
+![Build Photo 2](assets/17976838912697527294359299157464.jpg)
 
 
 ## How It Works
